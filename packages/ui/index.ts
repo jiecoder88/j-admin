@@ -1,1 +1,1 @@
-export const hello = (name: string) => `Hello from UI package, ${name}`;
+export * from './src/theme'
